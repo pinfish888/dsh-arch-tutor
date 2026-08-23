@@ -1,0 +1,7 @@
+# Dev overlay: loads dsh-arch-tutor into the web profile.
+# Usage: dsh web --patch dsh-plugin/dsh-arch-tutor/cordis.dev.yml
+- insert:
+    - id: arch-tutor
+      name: '@deepseek-ai/dsh-arch-tutor'
+      config:
+        defaultView: package-architecture

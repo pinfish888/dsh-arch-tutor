@@ -1,0 +1,7 @@
+# dsh-arch-tutor bundle patch
+# Add this to your profile's cordis.patch.yml or use as a standalone bundle.
+- insert:
+    - id: arch-tutor
+      name: '@deepseek-ai/dsh-arch-tutor'
+      config:
+        defaultView: package-architecture
